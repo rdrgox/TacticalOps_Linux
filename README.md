@@ -5,7 +5,9 @@
 - Fedora Linux 43
 - Arch (audio not working)
 
-This script is based on `TO-Fixed-Pack-v469e.zip` and `TOFP-LinuxFiles.zip` and automates the patch installation for `v3.4.0` and `v3.5.0`.
+
+> updated to 469e
+This script is based on `TO-Fixed-Pack-v469e.zip` and `TOFP469e-Linux-amd64.zip` and automates the patch installation for `v3.4.0` and `v3.5.0`.
 
 Original files can be found here:  
 [tactical-ops.eu](https://tactical-ops.eu/to-aot-fixed-pack.php)
@@ -28,28 +30,15 @@ chmod +x TacticalOps/TO3X0/System/TacticalOps.sh
 
 ## Troubleshooting
 
-Audio crash / ALAudio.so issue
-
-If the game crashes or fails during startup with audio-related errors, the problem is related to the `ALAudio.so` library.
-
-Example error:
+Audio crash. change the audio engine:
 
 ```bash
-[41] /home/user/TacticalOps/TO350/System/ut-bin-amd64() [0x405b0a] Signal: SIGIOT [iot trap] Aborting. Signal: SIGIOT [iot trap] History: appGetDllHandle <- UPackage::BindPackage <- UPackage::UPackage <- UObject::CreatePackage <- UObject::ResolveName <- UObject::StaticLoadObject <- UObject::StaticLoadClass <- UEngine::InitAudio <- UGameEngine::Init <- InitEngine <- main Exiting due to error ./TacticalOps.sh: línea 15: 11787 Abortado
+[Engine.Engine]
+AudioDevice=Audio.GenericAudioSubsystem
+...
+[Audio.GenericAudioSubsystem]
+UseSurround=True
 ```
-
-Fix
-
-- Run the install script normally.
-- Download and extract the fixed ALAudio.so file from the Unreal repository. [UnrealTournamentPatches](https://github.com/OldUnreal/UnrealTournamentPatches/releases/tag/v469e) -> 
-`OldUnreal-UTPatch469e-Linux-amd64.tar.bz2`
-- Replace the file located at:
-
-```bash
-TacticalOps/TO3X0/System/ALAudio.so
-```
-
-Screen resolution issues
 
 Edit: TacticalOps.ini
 

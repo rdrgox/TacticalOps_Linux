@@ -30,6 +30,8 @@ chmod +x TacticalOps/TO3X0/System/TacticalOps.sh
 
 ## Troubleshooting
 
+Edit: TacticalOps.ini
+
 Audio crash. change the audio engine:
 
 ```bash
@@ -40,7 +42,8 @@ AudioDevice=Audio.GenericAudioSubsystem
 UseSurround=True
 ```
 
-Edit: TacticalOps.ini
+
+Video
 
 ```bash
 [WinDrv.WindowsClient]

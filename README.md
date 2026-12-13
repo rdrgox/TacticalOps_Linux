@@ -29,9 +29,14 @@ chmod +x install.sh
 ./install.sh
 ```
 
+The installer detects your architecture, lets you choose the install location, and creates
+**Tactical Ops 3.4** and **Tactical Ops 3.5** shortcuts in your app menu and on your desktop.
+
+To uninstall, run `./install.sh` again and choose **Uninstall**.
+
 ### Run the game
 
-Navigate to the game's `System` directory:
+Launch **Tactical Ops 3.4** or **Tactical Ops 3.5** from your app menu, or navigate to the game's `System` directory:
 
 ```bash
 cd TacticalOps/TO3X0/System/
